@@ -1,0 +1,6 @@
+@media (max-width:768px) {
+.select_car_categoria{
+    justify-content: center;
+    flex-direction: column;
+}
+}

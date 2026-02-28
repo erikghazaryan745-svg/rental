@@ -1,0 +1,6 @@
+@media (max-width:1024px) {
+    .login {
+        display: flex;
+        flex-direction: column;
+    }
+}

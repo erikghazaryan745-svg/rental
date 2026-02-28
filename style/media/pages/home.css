@@ -1,0 +1,130 @@
+@media (max-width:1300px) {
+    .chuse_car .cars {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        grid-template-rows: repeat(3, 1fr) !important;
+        grid-column-gap: 8px !important;
+        grid-row-gap: 8px !important;
+    }
+}
+
+@media (max-width:1024px) {
+    h1 {
+        font-family: 'Work Sans' !important;
+        font-style: normal !important;
+        font-weight: 700 !important;
+        font-size: 32px !important;
+        line-height: 39px !important;
+    }
+
+    .advs {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        grid-template-rows: repeat(2, 1fr) !important;
+        grid-column-gap: 20px !important;
+        grid-row-gap: 20px !important;
+        padding-left: 100px !important;
+        
+    }
+
+    .chuse_car .cars {
+        display: grid !important;
+        grid-template-columns: repeat(1, 2fr) !important;
+        grid-template-rows: repeat(6, 1fr) !important;
+        grid-column-gap: 8px !important;
+        grid-row-gap: 8px !important;
+    }
+
+    .bokk_car {
+        height: 100%;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        gap: 50px;
+        background-size: cover;
+    }
+
+    .bokk_car2 {
+        width: 100% !important;
+    }
+
+    .bokk_car3 {
+        width: 100% !important;
+    }
+
+    .info_block {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .Counter {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 8px !important;
+
+    }
+
+    .Counter .car {
+        width: 100%;
+    }
+
+    .Counter .customers {
+        width: 100%;
+    }
+
+    .Counter .years {
+        width: 100%;
+    }
+
+    .Counter .mils {
+        width: 100%;
+    }
+
+    .baner {
+        flex-direction: column;
+        justify-content: center;
+        gap: 50px !important;
+    }
+
+    .fact_numbers_facts .baner {
+        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        gap: 50px;
+    }
+
+
+}
+
+@media (max-width:768px) {
+    .advs {
+        width: 100%;
+        flex-direction: column;
+        justify-content: center !important;
+    }
+
+    .Counter {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, 1fr);
+
+    }
+
+    .Counter .car {
+        width: 100%;
+    }
+
+    .Counter .customers {
+        width: 100%;
+    }
+
+    .Counter .years {
+        width: 100%;
+    }
+
+    .Counter .mils {
+        width: 100%;
+    }
+}

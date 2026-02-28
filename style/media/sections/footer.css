@@ -1,0 +1,106 @@
+@media (max-width:1024px) {
+
+    .detalis {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 20px;
+        grid-row-gap: 40px;
+    }
+
+    .detalis .logo {
+        width: 50%;
+    }
+
+    .detalis .adres {
+        width: 50%;
+    }
+
+    .detalis .gmail {
+        width: 50%;
+    }
+
+    .detalis .phone {
+        width: 50%;
+    }
+
+    .footer_text {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 20px;
+        grid-row-gap: 40px;
+    }
+
+    .faucibus {
+        width: 50%;
+    }
+
+    .Useful_links {
+        width: 50%;
+    }
+
+    .vehicles {
+        width: 50%;
+    }
+
+    .dawnload_app {
+        width: 50%;
+    }
+
+}
+
+@media (max-width:768px) {
+    .detalis {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .detalis .logo {
+        width: 100%;
+    }
+
+    .detalis .adres {
+        width: 100%;
+
+    }
+
+    .detalis .gmail {
+        width: 100%;
+
+    }
+
+    .detalis .phone {
+        width: 100%;
+
+    }
+
+    .footer_text {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .faucibus {
+        width: 100%;
+
+    }
+
+    .Useful_links {
+        width: 100%;
+
+    }
+
+    .vehicles {
+        width: 100%;
+
+    }
+
+    .dawnload_app {
+        width: 100%;
+        align-items: start;
+
+    }
+
+}
